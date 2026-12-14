@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Tiffany Vo 👋
+### Accounting Student | Aspiring CPA | Bookkeeping Experience
+📍 Tampa Bay, Florida, USA
+🎓 Pursuing a Career in Accounting
+💼 Seeking a Summer 2027 Accounting Internship
 
-<!--
-**TiffanyVoAccounting/TiffanyVoAccounting** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## About Me
+I am an accounting student with hands-on bookkeeping experience in the small business industry.
+My daily responsibilities include processing customer transactions, recording sales, tracking business expenses, reviewing payroll records, and monitoring inventory.
+I enjoy working with financial data, identifying errors, investigating discrepancies, and solving problems.
+My long-term goal is to become a Certified Public Accountant (CPA) in Florida.
+
+
+---
+
+
+## Education
+### University of South Florida (USF)
+- Planned transfer: Spring 2027
+- Intended Major: Accounting
+- ### Hillsborough College (HC)
+- Relevant coursework:
+    - Financial Accounting
+    - Managerial Accounting
+    - Principles of Macroeconomics
+    - Principles of Microeconomics
+    - Elementary Statistics
+    - Computers in Business
+    - Calculus for Business
+      
+  ---
+
+  
+  ## Professional Experience
+  ### Bookkeeping Assistant | True Nails
+  - Process daily customer payments.
+  - Record daily sales and technician earnings.
+  - Track monthly business expenses.
+  - Match expenses with receipts and invoices.
+  - Review employee hours for payroll accuracy.
+  - Monitor inventory and supply levels.
+  - Organize documents for tax preparation.
+ 
+  ---
+
+  
